@@ -4,6 +4,10 @@ An interactive, colorized walk-through of the Ed25519 signature scheme using the
 
 The program shows every intermediate value (hashes, clamping, scalars, points) and pauses so you can read the explanation before continuing. It also demonstrates the twisted Edwards addition law that Ed25519 actually uses.
 
+![img](https://github.com/user-attachments/assets/618b9845-13c7-452d-a7ac-df0778c7d763)
+
+
+
 ## What it demonstrates
 
 - SHA-512 key expansion and the precise bit operations used for clamping
