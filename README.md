@@ -11,7 +11,7 @@ The program shows every intermediate value (hashes, clamping, scalars, points) a
 - Edwards-form point addition (the algebraic replacement for the classical chord-and-tangent rule)
 - Scalar multiplication as repeated addition
 - Full signing and verification of the RFC 8032 empty-message test vector
-- The verification equation [S]B = R + [k]A
+- The verification equation $[S]B = R + [k]A$
 
 ## Requirements
 
@@ -53,7 +53,7 @@ Ed25519 uses the twisted Edwards curve
 -x² + y² = 1 + d x² y²
 ```
 
-over the field F_(2^255 - 19) with
+over the field $F_{2^{255}-19}$ with
 
 ```
 d = -121665/121666
